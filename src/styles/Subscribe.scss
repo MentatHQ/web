@@ -1,0 +1,48 @@
+.Subscribe {
+  margin: 30px auto;
+  max-width: 420px;
+  padding: 0 20px;
+  position: relative;
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid rgba(#E9F3FF, 0.3);
+    border-radius: 30px;
+    background: transparent;
+    outline: none;
+    font-size: 1.2rem;
+    color: white;
+    height: 53px;
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.7);
+      transition-duration: 0.3s;
+    }
+    &:focus {
+      &::placeholder {
+        color: rgba(255, 255, 255, 1);
+      }
+    }
+  }
+  button {
+    @extend %purpleGradient;
+    position: absolute;
+    cursor: pointer;
+    right: 26px;
+    top: 6px;
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+    color: white;
+    border-radius: 20px;
+    border: none;
+  }
+  .Thanks {
+    color: white;
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,83 @@
+@import "/fonts/fonts.css";
+@import "/fonts/styles.css";
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "y";
+  font-size: 14px;
+  line-height: 1.2;
+  color: #444;
+  font-weight: 300;
+  background-color: #fefefe;
+}
+
+img{
+  max-width: 100%;
+}
+
+%purpleGradient {
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#7058fa+0,7058fa+72,22a8ff+100 */
+  background: #7058fa; /* Old browsers */
+  background: -moz-linear-gradient(-45deg, #7058fa 0%, #7058fa 72%, #22a8ff 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(-45deg, #7058fa 0%,#7058fa 72%,#22a8ff 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(135deg, #7058fa 0%,#7058fa 72%,#22a8ff 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7058fa', endColorstr='#22a8ff',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+}
+@keyframes bounce {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-5px);
+  }
+}
+@-webkit-keyframes bounce {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-5px);
+  }
+}
+.bounce {
+  animation: bounce 1s infinite alternate;
+  -webkit-animation: bounce 1s infinite alternate;
+}
+
+a, a:visited {
+  cursor: pointer;
+  text-decoration: none;
+  color: #192f7d;
+  &:hover {
+    color: #122567;
+  }
+}
+p {
+  margin-bottom: 20px;
+}
+h1 {
+  font-size: 3.2rem;
+  font-weight: bold;
+}
+h2 {
+  font-size: 3.2rem;
+  font-weight: bold;
+}
+h3 {
+  font-size: 1.4rem;
+}
+@media (max-width: 800px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  h2 {
+    font-size: 2.2rem;
+    font-weight: bold;
+  }
+  h3 {
+    font-size: 1.1rem;
+  }
+}

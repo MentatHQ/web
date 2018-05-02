@@ -1,0 +1,202 @@
+.Home {
+  .CenterContent {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .Hero {
+    background-image: url("/img/hero-image-sm.jpg");
+    background-size: 100%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    height: 600px;
+    height: 100vh;
+    padding: 35vh 20px;
+    background-color: #0a0120;
+    position: relative;
+    @media (max-width: 800px) {
+      padding: 30vh 20px;
+    }
+    h1 {
+      color: white;
+      font-weight: bold;
+    }
+    .Scroll {
+      position: absolute;
+      bottom: 5px;
+      color: white;
+      left: 50%;
+      margin-left: -50px;
+      width: 100px;
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      p {
+        margin-bottom: 15px;
+      }
+    }
+  }
+  .About {
+    .Intro {
+      background-color: white;
+      padding: 150px 20px;
+      h2 {
+        margin-bottom: 50px;
+        font-weight: bold;
+      }
+      p {
+        font-size: 1.2rem;
+      }
+    }
+  }
+  .Description {
+    background-color: #F2F5FA;
+    margin-top: -40px;
+  }
+  .HomeTabs {
+    text-align: center;
+    top: -33px;
+    position: relative;
+  }
+  .TabMenu {
+    @extend %purpleGradient;
+    padding: 25px;
+    margin: 0 auto;
+    display: inline-block;
+    border-radius: 80px;
+    a {
+      color: white;
+      padding: 8px 30px;
+      font-weight: 400;
+      border-right: 1px solid #8073D3;
+      &:last-child {
+        border-right: 0;
+      }
+      &.active {
+        font-weight: bold;
+      }
+    }
+    @media (max-width: 800px) {
+      border-radius: 0;
+      a {
+        display: block;
+        border-right: none;
+      }
+    }
+  }
+  .TabContent {
+    margin: 50px 20px;
+    .TabImage {
+      margin-top: 20px;
+      @media (min-width: 800px) {
+        margin-top: 50px;
+        width: 380px;
+        &.Primary {
+          width: 800px;
+        }
+      }
+      @media (max-width: 800px) {
+        width: 30%;
+        &.Primary {
+          width: 100%;
+        }
+      }
+    }
+    .TabItem {
+      @media (min-width: 800px) {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+      }
+      .TabText {
+        max-width: 500px;
+        text-align: left;
+        h2 {
+          margin-bottom: 50px;
+        }
+        p {
+          font-size: 1.2rem;
+        }
+      }
+    }
+  }
+  .Team {
+    max-width: 940px;
+    margin: 100px auto 50px auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    .Person {
+      margin-bottom: 40px;
+      width: 300px;
+      text-align: center;
+      .Profile {
+        background-image: url("/img/dots-profile-bg.svg");
+        width: 200px;
+        margin: 10px auto;
+        img {
+          width: 180px;
+          margin: 10px;
+          transition-duration: .3s;
+        }
+        &:hover img {
+          filter: url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\'><filter id=\'grayscale\'><feColorMatrix type=\'matrix\' values=\'0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0 0 0 1 0\'/></filter></svg>#grayscale"); /* Firefox 3.5+ */
+          filter: gray; /* IE6-9 */
+          -webkit-filter: grayscale(100%); /* Chrome 19+ & Safari 6+ */
+        }
+      }
+      h3 {
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+      h4 {
+        margin-bottom: 10px;
+        color: #2E3042;
+        opacity: 0.5;
+      }
+      @media (max-width: 800px) {
+        width: 50%;
+        .Profile {
+          width: 120px;
+          img {
+            width: 100px;
+          }
+        }
+      }
+      .SocialLink {
+        img {
+          width: 16px;
+        }
+      }
+    }
+  }
+  .MailingList {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#4846a5+0,4846a5+72,8073d3+100 */
+    background: #4846a5; /* Old browsers */
+    background: -moz-linear-gradient(-45deg, #4846a5 0%, #4846a5 72%, #8073d3 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(-45deg, #4846a5 0%,#4846a5 72%,#8073d3 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(135deg, #4846a5 0%,#4846a5 72%,#8073d3 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#4846a5', endColorstr='#8073d3',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+    min-height: 240px;
+    padding: 80px 0;
+    h3 {
+      text-align: center;
+      color: white;
+    }
+  }
+  .Footer {
+    padding: 80px 0 50px 0;
+    .SocialLinks {
+      padding: 20px;
+      a {
+        padding: 20px;
+        color: #13002B;
+        font-size: 24px;
+        transition-duration: .2s;
+        &:hover  {
+          color: #481a81;
+        }
+      }
+    }
+  }
+}
