@@ -24,11 +24,11 @@ const teamMembers = [
     linkedIn: 'https://www.linkedin.com/in/ben-coleman-15055336/'
   },
   {
-    name: 'Leandro Peixoto',
-    img: 'leandro',
-    title: 'Lead Designer & Creative Director',
+    name: 'Maxim Pochtar',
+    img: 'maxim',
+    title: 'Blockchain Engineer',
     twitter: '',
-    linkedIn: 'https://www.linkedin.com/in/leopatmagnus/'
+    linkedIn: 'https://www.linkedin.com/in/maxpochtar/'
   },
   {
     name: 'Marcelo Creimer',
@@ -43,6 +43,13 @@ const teamMembers = [
     title: 'Full Stack Engineer',
     twitter: '',
     linkedIn: 'https://www.linkedin.com/in/samueldelesque/'
+  },
+  {
+    name: 'Leandro Peixoto',
+    img: 'leandro',
+    title: 'Lead Designer & Creative Director',
+    twitter: '',
+    linkedIn: 'https://www.linkedin.com/in/leopatmagnus/'
   },
   {
     name: 'David Doss',
