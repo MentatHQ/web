@@ -19,16 +19,17 @@ const Home = () => (
         <a href="/" onClick={ e => navigate(e, 'welcome') }>welcome</a>
         <a href="/" onClick={ e => navigate(e, 'about') }>about</a>
         <a href="/" onClick={ e => navigate(e, 'team') }>team</a>
-        <a href="/pdf/mentat-litepaper-v2.pdf" target="_blank" className="Button">litepaper</a>
+        <a href="/pdf/mentat-litepaper.pdf" target="_blank" className="Button">litepaper</a>
       </div>
     </div>
     <div className="MobileMenu">
       <a href="/"><img src="/img/logo-white.png" className="Logo" alt="Mentat" /></a>
-      <a href="/pdf/mentat-litepaper-v2.pdf" target="_blank" className="Button">litepaper</a>
+      <a href="/pdf/mentat-litepaper.pdf" target="_blank" className="Button">litepaper</a>
     </div>
     <div className="Hero">
       <div className="CenterContent" id="welcome">
-        <h1>Decentralized human intelligence as a Service.</h1>
+        <h1>The next evolution of work.</h1>
+        <h2>A decentralized market for on-demand human skill and intelligence, injected seamlessly into any application.</h2>
         <Subscribe />
       </div>
       <div className="Scroll">

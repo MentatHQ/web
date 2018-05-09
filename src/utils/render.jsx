@@ -20,12 +20,12 @@ const render = (component, data) => (
     <meta name="viewport" content="${viewPort}" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="shortcut icon" type="image/png" href="/img/favicon.png" />
-    <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:8080' : ''}/index.css" />
+    <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/index.css" />
   </head>
   <body>
     <div id="root">${renderToStaticMarkup(component)}</div>
     <script>window.INITIAL_STATE = ${JSON.stringify(data)};</script>
-    <script src="${process.env.ENV === 'local' ? 'http://localhost:8080' : ''}/bundle.js" async></script>
+    <script src="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/bundle.js" async></script>
   </body>
 </html>`
 );
