@@ -39,7 +39,7 @@ const Home = () => (
     </div>
     <section className="About">
       <div className="Intro CenterContent">
-        <h2 id="about">What is Mentat?</h2>
+        <h2 id="about">What is Mentat</h2>
         <p>Mentat is a blockchain-powered marketplace where applications can source intelligence from an on-demand, distributed workforce of human agents. Our platform enables anyone, from anywhere in the world, to offer their skills and knowledge to applications in exchange for instant, fee-less payment. Mentat's query-response smart contracts allow human intelligence tasks to plug into computer processes asynchronously, eliminating the time and cost inefficiencies typically associated with human workers. </p>
         <p>Our crypto-economic incentive system sports a pricing model that ensures that human agents are always available to meet the next request, skill tracking through distributed ledger technology to allow applications to target select skilled agents, and a peer review process that ensures accurate work, while moving more work towards the most successful agents. Mentat combines a machine-focused process with human-focused pricing, allowing fair earnings and business efficiency to coexist.</p>
       </div>
@@ -61,7 +61,7 @@ const Home = () => (
           <a href="https://t.me/mentatorg">
             <span className="icon-paper-plane" />
           </a>
-          <a href="https://www.facebook.com/Mentat-2057495954491282/">
+          <a href="https://www.facebook.com/mentatorg">
             <span className="icon-facebook" />
           </a>
           <a href="https://twitter.com/mentatorg">
