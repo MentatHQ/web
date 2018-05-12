@@ -22,7 +22,7 @@ const render = (component, data) => (
     <link rel="shortcut icon" type="image/png" href="/img/favicon.png" />
     <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/index.css" />
     <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/fonts/main.css" />
-    <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/fonts/icons.css" />
+    <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/fonts/icons.css?v=0.0.2" />
   </head>
   <body>
     <div id="root">${renderToStaticMarkup(component)}</div>

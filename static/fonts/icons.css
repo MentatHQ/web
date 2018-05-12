@@ -59,6 +59,9 @@
 .icon-down-open-big:before {
   content: "\67";
 }
+.icon-send-plane:before {
+  content: "\68";
+}
 .icon-medium:before {
   content: "\69";
 }

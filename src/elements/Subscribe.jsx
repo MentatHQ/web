@@ -38,7 +38,7 @@ class Subscribe extends React.Component {
             }}>
               <input placeholder="Email address" onChange={e => this.setState({ email: e.target.value })} />
               <button type="submit" title="Subscribe">
-                <span className="icon-paper-plane" />
+                <span className="icon-send-plane" />
               </button>
             </form>
         }
