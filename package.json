@@ -8,7 +8,7 @@
     "dev": "nodemon ./build/server.js",
     "build": "babel src -d build",
     "build-watch": "babel src --watch -d build",
-    "deploy": "rsync -rvz ~/Code/mentat/ mentat:/home/ubuntu/mentat --exclude=.git --exclude=node_modules",
+    "deploy": "rsync -rvz ~/Code/mentat/web/* mentat:/home/ubuntu/web --exclude=.git --exclude=node_modules",
     "gzip": "gzip -9rk ./static"
   },
   "devDependencies": {
