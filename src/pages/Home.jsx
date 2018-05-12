@@ -20,11 +20,37 @@ const Home = () => (
         <a href="/" onClick={ e => navigate(e, 'about') }>about</a>
         <a href="/" onClick={ e => navigate(e, 'team') }>team</a>
         <a href="/pdf/mentat-litepaper.pdf" target="_blank" className="Button">litepaper</a>
+        <a href="https://t.me/mentatorg" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-paper-plane" />
+        </a>
+        <a href="https://www.facebook.com/Mentat-2057495954491282/" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-facebook" />
+        </a>
+        <a href="https://twitter.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-twitter" />
+        </a>
+        <a href="https://medium.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-medium" />
+        </a>
       </div>
     </div>
     <div className="MobileMenu">
       <a href="/"><img src="/img/logo-white.png" className="Logo" alt="Mentat" /></a>
       <a href="/pdf/mentat-litepaper.pdf" target="_blank" className="Button">litepaper</a>
+      <div className="SocialLinks">
+        <a href="https://t.me/mentatorg" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-paper-plane" />
+        </a>
+        <a href="https://www.facebook.com/Mentat-2057495954491282/" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-facebook" />
+        </a>
+        <a href="https://twitter.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-twitter" />
+        </a>
+        <a href="https://medium.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener" className="SocialLink">
+          <span className="icon-medium" />
+        </a>
+      </div>
     </div>
     <div className="Hero">
       <div className="CenterContent" id="welcome">
@@ -58,14 +84,17 @@ const Home = () => (
     <section className="Footer">
       <div className="CenterContent">
         <div className="SocialLinks">
-          <a href="https://t.me/mentatorg">
+          <a href="https://t.me/mentatorg" target="_blank" rel="nofollow noreferrer noopener">
             <span className="icon-paper-plane" />
           </a>
-          <a href="https://www.facebook.com/mentatorg">
+          <a href="https://www.facebook.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener">
             <span className="icon-facebook" />
           </a>
-          <a href="https://twitter.com/mentatorg">
+          <a href="https://twitter.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener">
             <span className="icon-twitter" />
+          </a>
+          <a href="https://medium.com/mentatorg" target="_blank" rel="nofollow noreferrer noopener">
+            <span className="icon-medium" />
           </a>
         </div>
         <p>© 2018 MENTAT</p>

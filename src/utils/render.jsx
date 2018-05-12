@@ -21,6 +21,8 @@ const render = (component, data) => (
     <link rel="manifest" href="/manifest.json" />
     <link rel="shortcut icon" type="image/png" href="/img/favicon.png" />
     <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/index.css" />
+    <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/fonts/main.css" />
+    <link rel="stylesheet" href="${process.env.ENV === 'local' ? 'http://localhost:6148' : ''}/fonts/icons.css" />
   </head>
   <body>
     <div id="root">${renderToStaticMarkup(component)}</div>

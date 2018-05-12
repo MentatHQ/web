@@ -28,14 +28,24 @@
         background-color: transparent;
         transition-duration: .3s;
         position: absolute;
-        left: 5px;
+        left: 50%;
         bottom: -5px;
       }
       &:hover {
         color: white;
         &:before {
           width: 100%;
+          left: 0;
           background-color: white;
+        }
+      }
+      &.SocialLink {
+        margin: 10px 0;
+        &:hover{
+          transform: scale(1.1);
+          &:before {
+            width: 0;
+          }
         }
       }
       &.Button {
@@ -74,9 +84,17 @@
   .Logo {
     max-width: 170px;
   }
+  .SocialLinks {
+    display: flex;
+  }
   a {
     display: block;
     margin-bottom: 20px;
+    &.SocialLink {
+      color: white;
+      font-size: 1.5rem;
+      padding: 7px;
+    }
   }
   .Button {
     color: white;
