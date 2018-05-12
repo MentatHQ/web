@@ -2,14 +2,13 @@
   box-sizing: border-box;
 }
 
-body{
-  font-family: "y";
-  font-size: 16px;
+body {
+  font-family: y;
   font-size: 14px;
   line-height: 1.2;
-  color: #444;
+  color: #2E3042;
   font-weight: 300;
-  background-color: #fefefe;
+  background-color: #fff;
 }
 
 img{
@@ -17,12 +16,18 @@ img{
 }
 
 %purpleGradient {
-  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#7058fa+0,7058fa+72,22a8ff+100 */
   background: #7058fa; /* Old browsers */
-  background: -moz-linear-gradient(-45deg, #7058fa 0%, #7058fa 72%, #22a8ff 100%); /* FF3.6-15 */
-  background: -webkit-linear-gradient(-45deg, #7058fa 0%,#7058fa 72%,#22a8ff 100%); /* Chrome10-25,Safari5.1-6 */
-  background: linear-gradient(135deg, #7058fa 0%,#7058fa 72%,#22a8ff 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  background: -moz-linear-gradient(-45deg, #7058fa 59%, #22a8ff 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(-45deg, #7058fa 59%,#22a8ff 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(135deg, #7058fa 59%,#22a8ff 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
   filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7058fa', endColorstr='#22a8ff',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+}
+%purpleGradient-btn {
+  background: #6759f8; /* Old browsers */
+  background: -moz-linear-gradient(45deg, #6759f8 0%, #2275ff 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(45deg, #6759f8 0%,#2275ff 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(45deg, #6759f8 0%,#2275ff 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#6759f8', endColorstr='#2275ff',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
 }
 @keyframes bounce {
   from {
@@ -58,11 +63,11 @@ p {
 }
 h1 {
   font-size: 3.2rem;
-  font-weight: bold;
+  font-weight: 700;
 }
 h2 {
   font-size: 3.2rem;
-  font-weight: bold;
+  font-weight: 700;
 }
 h3 {
   font-size: 1.4rem;
@@ -73,7 +78,6 @@ h3 {
   }
   h2 {
     font-size: 2.2rem;
-    font-weight: bold;
   }
   h3 {
     font-size: 1.1rem;

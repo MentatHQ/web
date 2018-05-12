@@ -51,19 +51,19 @@
       &.Button {
         border: 2px solid #606CFF;
         border-radius: 100px;
-        padding: 9px 28px;
+        padding: 8px 28px;
         &:before {
           height: 0;
         }
         &:hover {
           text-decoration: none;
-          border: 2px solid white;
+          border: 2px solid #2275FF;
         }
       }
     }
   }
   .Logo {
-    width: 170px;
+    width: 180px;
   }
 }
 .MobileMenu {
@@ -101,6 +101,7 @@
     border: 2px solid #606CFF;
     border-radius: 100px;
     padding: 9px 28px;
+    margin: 50px;
     &:before {
       height: 0;
     }
